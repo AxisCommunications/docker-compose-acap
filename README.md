@@ -1,6 +1,14 @@
 <!-- omit in toc -->
 # The Docker Compose ACAP application
 
+> [!WARNING]
+> **Archived**
+>
+> This repository is archived and no longer actively maintained.
+> The system prerequisites required to run this application are no longer included in AXIS OS 13.
+> Developers should migrate to the ACAP Native SDK and the current ACAP development workflow
+> to ensure compatibility with newer AXIS OS versions. See more information in [ACAP documentation](https://developer.axis.com/acap/).
+
 The Docker Compose ACAP application, from here on called the application, provides the means to run rootless
 Docker on a compatible Axis device. In addition it bundles the Docker CLI and the Docker Compose CLI.
 
